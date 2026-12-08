@@ -30,7 +30,7 @@ is non-commercial only.
 ## 2. App (Vercel)
 
 1. Import the repository. Root directory: `web`. Framework: Next.js.
-2. Settings → Functions → Region: **Mumbai (bom1)**, next to the database.
+2. Region is pinned to **Mumbai (bom1)** in `vercel.json`. Every push to `main` deploys to production; other branches get preview URLs.
 3. Environment variables (Production):
    ```
    DATABASE_URL_APP      = postgres://erp_app.<ref>:<app-pw>@aws-0-ap-south-1.pooler.supabase.com:6543/postgres
