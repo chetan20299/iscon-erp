@@ -1,0 +1,12 @@
+/* Clean A4 pages for the /print views: nothing from the app shell, white paper, colours kept. */
+@page { size: A4; margin: 10mm; }
+@media print {
+  html { font-size: 11px; }
+  html, body { background: #fff !important; }
+  body > :not(.print-page) { display: none !important; }
+  .print-toolbar { display: none !important; }
+  .print-page { padding: 0 !important; background: #fff !important; }
+  .print-sheet .scroll-x { overflow: visible !important; }
+  .print-sheet tr, .print-sheet section { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

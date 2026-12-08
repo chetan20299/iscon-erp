@@ -1,0 +1,22 @@
+# Local tooling and notes (not part of the product)
+/.remember/
+/.snapshots/
+/.agent-brief.md
+.claude/settings.local.json
+
+# Secrets: only web/.env.example is committed
+.env*
+!.env.example
+
+# Build, dependencies, test output (web/.gitignore has the rest)
+node_modules/
+.next/
+/web/e2e/.results/
+/web/backups/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# crash dumps
+*.stackdump
+/web/undefined/

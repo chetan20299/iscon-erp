@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="ISCON PANIPURI"><title>ISCON PANIPURI</title>
+<circle cx="50" cy="50" r="50" fill="#0e3b2c"/>
+<circle cx="50" cy="50" r="44.5" fill="none" stroke="#f2951b" stroke-width="2.5"/>
+<path d="M27 64c0-9 10.3-16 23-16s23 7 23 16-10.3 18-23 18-23-9-23-18Z" fill="#f2951b"/>
+<path d="M31 67c3 7 10 11 18 12" stroke="#fbf5e9" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".55"/>
+<ellipse cx="50" cy="58" rx="9.5" ry="3.6" fill="#5a2f05"/><ellipse cx="50" cy="58.6" rx="7.2" ry="2.3" fill="#9bd3b4"/>
+<path d="M33 26a9 9 0 0 1 10-7 13 13 0 0 1 14 0 9 9 0 0 1 10 7 9 9 0 0 1-1 17H34a9 9 0 0 1-1-17Z" fill="#fff"/>
+<rect x="34" y="40" width="32" height="8" rx="2" fill="#fff"/><path d="M34 41.3h32" stroke="#0e3b2c" stroke-width="1.6" opacity=".35"/>
+<path d="M73 60c6-6 13-6 17-3-4 6-11 7-17 3Z" fill="#2f7a4f"/><path d="M74 60c5-1 9-2 14-3" stroke="#9bd3b4" stroke-width="1" fill="none"/>
+</svg>
